@@ -1,0 +1,12 @@
+/* Ajouts : mode sombre et adhan. Le mode clair reste celui de style.css. */
+header #theme{margin-left:auto;display:grid;place-items:center}#theme svg{width:20px;height:20px}
+#adhanstop{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(132px + env(safe-area-inset-bottom));z-index:6;white-space:nowrap}
+#adhanstop[hidden]{display:none}
+:root[data-theme=dark]{--bg:#1f1712;--card:#2c221b;--fg:#f0e3d3;--mut:#bba48f;--acc:#c9a27c;--soft:#3d2e23;--beige:#3a2c21;--line:#4a392c;--on:#241a13;--gold:#d4af6a;color-scheme:dark}
+[data-theme=dark] header,[data-theme=dark] .tap,[data-theme=dark] .choice input:checked+span{color:#f6ead9}
+[data-theme=dark] header button{background:#ffffff1a}
+[data-theme=dark] .hero{background:linear-gradient(135deg,#5a4332,#3f3025);color:#f6ead9}
+[data-theme=dark] .verse.playing{background:#3b2d22}
+[data-theme=dark] .badge.meccan{color:#e8d3b9}[data-theme=dark] .badge.medinan{background:#6a503c;color:#f6ead9}
+[data-theme=dark] .grid .ico{color:#e3c59f}
+[data-theme=dark] #welcome{background:linear-gradient(#241a13,#35271d)}[data-theme=dark] .brand h2{color:#e8d3b9}
