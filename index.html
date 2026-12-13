@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#94705a">
+<title>Mon Deen</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><button id="back" aria-label="Retour">‹</button><h1 id="title">Mon Deen</h1></header>
+<main id="main"></main>
+<div id="player" hidden>
+  <button data-p="prev" aria-label="Verset précédent">⏮</button>
+  <button data-p="toggle" aria-label="Lecture ou pause">⏸</button>
+  <button data-p="next" aria-label="Verset suivant">⏭</button>
+  <span id="pinfo"></span>
+  <button data-p="stop" aria-label="Arrêter">✕</button>
+</div>
+<div id="scroll"></div>
+<div id="toast" role="status"></div>
+<nav>
+  <a href="#/"><span aria-hidden="true" data-icon="house-plus"></span>Accueil</a><a href="#/coran"><span aria-hidden="true" data-icon="book-open"></span>Coran</a><a href="#/priere"><span aria-hidden="true" data-icon="landmark"></span>Prières</a><a href="#/invocations"><span aria-hidden="true" data-icon="hand-heart"></span>Invocations</a><a href="#/profil"><span aria-hidden="true" data-icon="user-round"></span>Profil</a>
+</nav>
+<script src="lib/adhan.js"></script>
+<script src="lib/icons.js"></script>
+<script src="recits.js"></script>
+<script src="extra.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

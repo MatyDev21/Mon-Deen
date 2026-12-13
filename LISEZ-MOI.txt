@@ -1,0 +1,23 @@
+MON DEEN — application musulmane
+
+SUR ORDINATEUR
+1. Extrayez tout le fichier ZIP.
+2. Ouvrez le dossier « mon-deen », puis double-cliquez sur index.html.
+
+SUR TÉLÉPHONE (installation comme une application)
+1. Sur un ordinateur, extrayez le ZIP.
+2. Allez sur https://app.netlify.com/drop et glissez le dossier « mon-deen » (compte gratuit conseillé pour conserver le lien).
+3. Ouvrez le lien obtenu sur votre téléphone.
+   Android (Chrome) : menu ⋮ puis « Ajouter à l'écran d'accueil ».
+   iPhone (Safari) : bouton Partager puis « Sur l'écran d'accueil ».
+La localisation et la boussole demandent cette adresse en https.
+
+NOTIFICATIONS
+Elles demandent l'adresse en https et arrivent seulement tant que l'application reste ouverte.
+
+HORS CONNEXION
+Les textes déjà ouverts restent disponibles. L'audio nécessite Internet.
+
+AVANT DE PARTAGER
+Vérifiez les conditions des sources (écran « Sources » de l'application). L'édition de la Citadelle
+interdit la vente ; la traduction et les tafsirs restent la propriété de leurs auteurs.
